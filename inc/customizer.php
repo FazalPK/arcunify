@@ -104,7 +104,7 @@ function arcunify_settings_schema() {
 		'output_schema'  => array( 'au_advanced', 'checkbox', __( 'Output structured data (Organization, FAQ, breadcrumbs)', 'arcunify' ), true, __( 'Untick if an SEO plugin already outputs Organization schema.', 'arcunify' ) ),
 
 		// Advanced.
-		'gtm_id'         => array( 'au_advanced', 'text', __( 'Google Tag Manager container ID', 'arcunify' ), 'GTM-KRNHXWK2', __( 'Preserved from the current site. Clear this if a plugin (e.g. Site Kit) already outputs GTM, to avoid double tracking.', 'arcunify' ) ),
+		'gtm_id'         => array( 'au_advanced', 'text', __( 'Extra Google Tag Manager containers', 'arcunify' ), 'GTM-KRNHXWK2', __( 'GTM-5VBQLRDP always loads. Add other container IDs here, separated by commas. GTM-KRNHXWK2 is preserved from the previous site; clear it to stop loading it.', 'arcunify' ) ),
 	);
 
 	return $schema;
